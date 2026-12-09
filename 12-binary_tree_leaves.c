@@ -1,6 +1,6 @@
 #include"binary_trees.h"
 /**
- * binatry_tree_leaves - count leaves on a binary tree
+ * binary_tree_leaves - count leaves on a binary tree
  * @tree: pointer to the root node of the tree to count the leaves
  * Return: Number of leaves, or 0 if NULL
  */
