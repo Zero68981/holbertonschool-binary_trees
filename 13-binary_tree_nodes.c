@@ -1,7 +1,8 @@
 #include"binary_trees.h"
 /**
- * binary_tree_node - count the number of node on the binary tree
+ * binary_tree_nodes - Counts nodes with at least 1 child
  * @tree: pointer to the root node of the tree to count the node
+ * 
  * Return: number of node, or 0 if tree is NULL
  */
 size_t binary_tree_nodes(const binary_tree_t *tree)
